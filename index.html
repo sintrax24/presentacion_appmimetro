@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Mi Metro</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="metro-lines">
+    <div class="metro-line green"></div>
+    <div class="metro-line yellow"></div>
+    <div class="metro-line gray"></div>
+  </div>
+  <aside class="sidebar" id="sidebar">
+    <nav class="nav-links">
+      <button data-section="home"><span class="nav-icon">🏠</span><span class="nav-text">Inicio</span></button>
+      <button data-section="objective"><span class="nav-icon">🎯</span><span class="nav-text">Objetivo</span></button>
+      <button data-section="justification"><span class="nav-icon">💡</span><span class="nav-text">Justificación</span></button>
+      <button data-section="results"><span class="nav-icon">📊</span><span class="nav-text">Resultados</span></button>
+      <button data-section="manual"><span class="nav-icon">📖</span><span class="nav-text">Manual</span></button>
+      <button data-section="creators"><span class="nav-icon">👥</span><span class="nav-text">Creadores</span></button>
+      <button data-section="features"><span class="nav-icon">⚙️</span><span class="nav-text">Características</span></button>
+      <button data-section="data"><span class="nav-icon">📈</span><span class="nav-text">Ejemplos</span></button>
+      <button data-section="contact"><span class="nav-icon">✉️</span><span class="nav-text">Contacto</span></button>
+    </nav>
+  </aside>
+  <button id="sidebar-toggle" title="Menú" class="sidebar-toggle">☰</button>
+  <main id="main-content" class="main-grid">
+    <section id="section-home"></section>
+    <section id="section-objective" style="display:none;"></section>
+    <section id="section-justification" style="display:none;"></section>
+    <section id="section-results" style="display:none;"></section>
+    <section id="section-manual" style="display:none;"></section>
+    <section id="section-creators" style="display:none;"></section>
+    <section id="section-features" style="display:none;"></section>
+    <section id="section-data" style="display:none;"></section>
+    <section id="section-contact" style="display:none;"></section>
+  </main>
+  <footer class="footer">
+  Proyecto de grados © 2025 | App Mi Metro
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
